@@ -1,5 +1,5 @@
-const CACHE = 'eicr-go-mxb4820t';
-const FILES = ["./","index.html","assets/index-CqLn0bzV.js","assets/report-BVgo_xkq.js","assets/index-D6MhjTQy.css","assets/worker-DiPg2XIq.js","icon-192.png","icon-512.png","icon.svg","manifest.webmanifest"];
+const CACHE = 'eicr-go-mxbspbyh';
+const FILES = ["./","index.html","assets/index-DkVo5Am4.js","assets/report-C8YZ7KfG.js","assets/index-q2X_qrx0.css","assets/worker-DiPg2XIq.js","icon-192.png","icon-512.png","icon.svg","manifest.webmanifest"];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
 });
